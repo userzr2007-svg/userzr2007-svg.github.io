@@ -1,25 +1,29 @@
-# Página de Nayson — servicio técnico en Baní
+# Zr Técnico — página web (Nayson, Baní)
 
 Página hecha a medida para vender tres servicios: **mantenimiento de PC y laptop**,
 **infraestructura para streamers** y **grabación/edición de video**, con un
 **formulario que genera la solicitud lista para enviar por correo o por Instagram DM**
 (no necesita servidor ni base de datos).
 
+**Publicada en:** https://userzr2007-svg.github.io/
+
 ## Datos ya configurados
 
 | Dato | Valor |
 |---|---|
-| Nombre | Nayson |
+| Marca | Zr Técnico |
+| Persona | Nayson |
 | Ciudad | Baní, República Dominicana |
 | Instagram | [@nayson_bertran](https://instagram.com/nayson_bertran) |
 | Correo | naysonyt453@gmail.com |
+| Horario | Lun a sáb · 9:00 a. m. – 5:00 p. m. |
 | WhatsApp | *(no tiene: el sitio no lo muestra)* |
 
 Todo eso se cambia en el bloque `CONFIG` al inicio del `<script>`, al final del archivo:
 
 ```js
 const CONFIG = {
-  marca: "Nayson",
+  marca: "Zr Técnico",
   ciudad: "Baní, República Dominicana",
   instagram: "nayson_bertran",   // sin @
   email: "naysonyt453@gmail.com",
